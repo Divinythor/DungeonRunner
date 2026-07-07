@@ -1,0 +1,77 @@
+# Unreal Engine - Generierte Verzeichnisse
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Kompilierte Objekte
+*.o
+*.obj
+*.lib
+*.exp
+*.pdb
+*.pch
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docinfo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.ncb
+*.opendb
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+
+# VS Code
+.vscode/
+
+# Projektdateien (werden automatisch generiert)
+*.sln
+*.xcworkspace
+*.xcodeproj
+
+# Unreal Engine Projektdateien (automatisch generiert)
+Intermediate/
+*.VC.db
+*.VC.opendb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
+
+# Crash-Reporter
+Crashes/
+
+# Swarm-Cache (falls vorhanden)
+SwarmCache/
+
+# Pakete / Releases
+Packages/
+
